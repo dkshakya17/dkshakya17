@@ -76,7 +76,7 @@ I am an **Engineering Manager** based in Hyderabad, India, with **10+ years of e
 
 ### 🌐 Connect & Writing
 
-- **Portfolio:** [deepprogrammer.in](https://deepprogrammer.in/)
+- **Portfolio:** [dev.deepprogrammer.in](https://dev.deepprogrammer.in/)
 - **Blog:** [shakyadeep23.hashnode.dev](https://shakyadeep23.hashnode.dev/)
 - **LinkedIn:** [linkedin.com/in/deepak-kumar-5bb50298](https://www.linkedin.com/in/deepak-kumar-5bb50298/)
 - **X (Twitter):** [@dkshakya93](https://twitter.com/dkshakya93)
